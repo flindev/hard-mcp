@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "fyi.hard/hard",
+  "description": "Check a message, link or phone number for a scam, and check a company before an agent signs in.",
+  "title": "HARD",
+  "version": "1.0.1",
+  "websiteUrl": "https://hard.fyi",
+  "icons": [
+    {
+      "src": "https://hard.fyi/images/brand/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://hard.fyi/images/brand/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.hard.fyi/mcp"
+    }
+  ]
+}
