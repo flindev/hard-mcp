@@ -1,5 +1,7 @@
 # HARD MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-flindev-hard-mcp-e2ce0cb5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-flindev-hard-mcp-e2ce0cb5)
+
 HARD's remote MCP server lets an AI agent check a message, link or phone number for a scam, and check a company before it signs in there on someone's behalf. It's the same scam check that [HARD](https://hard.fyi) runs in its browser extension and phone apps.
 
 - **Endpoint:** `https://api.hard.fyi/mcp` (streamable HTTP)
